@@ -1,0 +1,15 @@
+torch
+torchaudio
+torchvision
+numpy
+pandas
+librosa
+scikit-learn
+matplotlib
+sounddevice
+soundfile
+silero-vad
+noisereduce
+joblib
+tqdm
+streamlit
